@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #c8a2ff, #a084e8, #7f5af0);
+    background-size: 400% 400%;
+    animation: gradasi 10s ease infinite;
+    overflow-x: hidden;
+}
+
+/* Animasi gradasi bergerak */
+@keyframes gradasi {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Container */
+.container {
+    width: 85%;
+    margin: 60px auto;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Judul */
+h1, h2 {
+    color: #7b2cbf;
+}
+
+/* Link */
+a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #9d4edd, #c77dff);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+a:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #7b2cbf, #9d4edd);
+}
+
+/* Banyak kupu-kupu */
+.butterfly {
+    position: fixed;
+    font-size: 30px;
+    animation: fly 20s linear infinite;
+}
+
+@keyframes fly {
+    0% { transform: translateX(-100px) translateY(0); }
+    25% { transform: translateX(300px) translateY(-50px); }
+    50% { transform: translateX(600px) translateY(50px); }
+    75% { transform: translateX(900px) translateY(-30px); }
+    100% { transform: translateX(1200px) translateY(0); }
+}
